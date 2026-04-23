@@ -1,0 +1,23 @@
+[
+  {
+    "lambda": 0.1,
+    "test_accuracy": 45.49,
+    "initial_sparsity_percent": 19.737038302800222,
+    "sparsity_percent": 26.647258768110895,
+    "histogram_path": "outputs/gate_hist_lambda_0.1.png"
+  },
+  {
+    "lambda": 0.5,
+    "test_accuracy": 45.89,
+    "initial_sparsity_percent": 19.792138304541655,
+    "sparsity_percent": 44.74139188318473,
+    "histogram_path": "outputs/gate_hist_lambda_0.5.png"
+  },
+  {
+    "lambda": 1.0,
+    "test_accuracy": 45.73,
+    "initial_sparsity_percent": 19.733473808860406,
+    "sparsity_percent": 59.14396093096963,
+    "histogram_path": "outputs/gate_hist_lambda_1.png"
+  }
+]
